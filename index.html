@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Blue Bay Kitchen</title>
+
+<style>
+body {
+    background-color: #eaf4ff;
+    font-family: Georgia, serif;
+    margin: 0;
+}
+
+header {
+    background-color: navy;
+    color: gold;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background-color: gold;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: navy;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+section {
+    width: 70%;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: white;
+    border-left: 8px solid navy;
+    border-radius: 6px;
+}
+
+h2 {
+    color: navy;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: navy;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid lightgray;
+}
+
+ul {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+input, select, textarea {
+    padding: 8px;
+    margin: 6px 0;
+    width: 90%;
+}
+
+button {
+    background-color: navy;
+    color: gold;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐟 Blue Bay Kitchen 🐟</h1>
+    <p>Fresh Seafood and Tasty Meals</p>
+</header>
+
+<nav>
+    <a href="menu.html">Menu</a>
+    <a href="#services">Services</a>
+    <a href="#order">Order</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="menu">
+    <h2>Our Menu</h2>
+    <table>
+        <tr>
+            <th>Item</th>
+            <th>Type</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Fish Fry</td>
+            <td>Starter</td>
+            <td>₹180</td>
+        </tr>
+        <tr>
+            <td>Prawn Biryani</td>
+            <td>Main Course</td>
+            <td>₹250</td>
+        </tr>
+        <tr>
+            <td>Veg Fried Rice</td>
+            <td>Main Course</td>
+            <td>₹140</td>
+        </tr>
+        <tr>
+            <td>Chocolate Brownie</td>
+            <td>Dessert</td>
+            <td>₹90</td>
+        </tr>
+    </table>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <ul>
+        <li>Dine-in with sea view</li>
+        <li>Takeaway counter</li>
+        <li>Home delivery within 5 km</li>
+        <li>Party and birthday bookings</li>
+    </ul>
+</section>
+
+<section id="order">
+    <h2>Order Now</h2>
+    <form>
+        <input type="text" placeholder="Your Name"><br>
+        <select>
+            <option>Fish Fry</option>
+            <option>Prawn Biryani</option>
+            <option>Veg Fried Rice</option>
+            <option>Chocolate Brownie</option>
+        </select><br>
+        <input type="number" placeholder="Quantity" min="1"><br><br>
+        <button type="submit">Place Order</button>
+    </form>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Phone: 9876543210</p>
+    <form>
+        <input type="text" placeholder="Enter Your Name"><br>
+        <input type="email" placeholder="Enter Your Email"><br>
+        <textarea placeholder="Your Message"></textarea><br><br>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Blue Bay Kitchen. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
